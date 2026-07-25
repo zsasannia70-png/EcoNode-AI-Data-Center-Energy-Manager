@@ -8,6 +8,10 @@ EcoNode AI is a prototype energy-management platform designed to connect data-ce
 
 [Open the EcoNode AI Prototype](https://data-centre-energy-manager.vercel.app/)
 
+## Demo Video
+
+https://github.com/user-attachments/assets/fc89dcd8-c8fb-481a-a85b-6e063119d3e6
+
 ## Project Status
 
 **Functional prototype / proof of concept**
